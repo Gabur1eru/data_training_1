@@ -20,9 +20,6 @@ O projeto teve como foco principal transformar dados brutos em informações út
 - Power BI
 - CSV Dataset
 
----
-
-![alt text](image.png)
 
 ---
 
